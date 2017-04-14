@@ -1,0 +1,1 @@
+Code analyzing has been done by VS Code Analyzer. One warning has been found and fixed by Somakex (Győri-Molnár Bence Soma) and Taki1994 (Takács Norbert). 
