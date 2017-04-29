@@ -1,0 +1,1 @@
+The task was to check the test code coverage after the other team created more unit tests.
