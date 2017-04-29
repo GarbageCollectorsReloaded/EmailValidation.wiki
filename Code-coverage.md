@@ -3,6 +3,9 @@ The initial state:
 ![Coverage](https://cdn.discordapp.com/attachments/296641167720710145/307957390836498442/unknown.png "coverage")
 
 #11 has been fixed by elminainos
+  * TestForNullAttribute
+     * Checking if passed null is handled correctly.
+     * Assertion for false.
 
 #10 has been fixed by Somakex
 
