@@ -8,6 +8,9 @@ The initial state:
      * Assertion for false.
 
 #10 has been fixed by Somakex
+  * TestForSkippingDomain
+     * Checking if validation is correct with an invalid email and the top level domain's value at false.
+     * Assertion for false.
 
 Results after project:
 ![Coverage](https://cdn.discordapp.com/attachments/296641167720710145/307963798587965440/unknown.png "final result")
