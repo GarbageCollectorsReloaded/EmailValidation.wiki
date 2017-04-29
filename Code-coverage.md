@@ -1,1 +1,9 @@
 The task was to check the test code coverage after the other team created more unit tests.
+The initial state:
+![Coverage](https://cdn.discordapp.com/attachments/296641167720710145/307957390836498442/unknown.png "coverage")
+
+#11 has been fixed by elminainos
+
+#10 has been fixed by Somakex
+
+Results after project:
