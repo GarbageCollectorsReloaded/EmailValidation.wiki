@@ -1,0 +1,1 @@
+Tried coverage solutions other than VS built in:
