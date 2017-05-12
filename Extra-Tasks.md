@@ -1,0 +1,1 @@
+We uniformized the test cases where it was possible and reached a 100% code coverage.
